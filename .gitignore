@@ -1,0 +1,8 @@
+@"
+.venv/
+test_output/
+__pycache__/
+*.pyc
+*.pyo
+.env
+"@ | Set-Content -Encoding ascii .gitignore
